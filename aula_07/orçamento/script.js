@@ -1,19 +1,32 @@
+
 function calcular(){
 
-    var pao = document.getElementById("pao").value;
-    var bolo = document.getElementById("bolo").value;
-    var cafe = document.getElementById("cafe").value;
 
-    var valorPao = 1;
-    var valorBolo = 15;
-    var valorCafe = 5;
+    var campoPao = document.getElementById("pao").value;
+    var campoBolo = document.getElementById("bolo").value;
+    var campoCafe = document.getElementById("cafe").value;
+    var camporesultado = document.getElementById("resultado");
 
-    
-    var total =
-        (pao * valorPao) +
-        (bolo * valorBolo) +
-        (cafe * valorCafe);
+    var resultado = 0;
 
-    document.getElementById("resultado").innerHTML =
-        "Total: R$ " + total.toFixed(2);
+    resultado = (campoPao * 1.00) + (campoBolo * 15.00)  + (campoCafe * 5.00);
+
+
+    alert(resultado);
+
+    camporesultado.innerHTML = "AMANHA VAMOS TERMINAR!"
+
+    for(var i=0; i < 10; i++){
+        alert("Bom dia Bruno");
+    }
+
 }
+
+
+// function teste(){
+//     var campoPao = document.getElementById("pao");
+
+//     if(campoPao.value > 50){
+//         campoPao.value = 50;
+//     }
+// }
